@@ -1,0 +1,1 @@
+Welcome to the albam_reloaded wiki! The Blender add-on that breaks the limits of modding Resident Evil 5 game
