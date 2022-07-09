@@ -1,3 +1,5 @@
-Albam works directly with arc archives, importing known file formats to blender. Every mesh parented to an imported armature will be exported.
+Albam works directly with arc archives, importing known file formats to blender.
+![image](https://user-images.githubusercontent.com/18252816/178117714-63d9d95d-8857-4360-969d-c4d1fb54fa6c.png)
 
-![image](https://user-images.githubusercontent.com/18252816/178116248-04334074-cb0d-408e-8182-cd82864e85ac.png)
+.mod file is a mesh format, some archives have a few of them inside
+
