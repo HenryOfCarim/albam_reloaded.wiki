@@ -1,4 +1,6 @@
-The addon adds a UI panel in the 3D view
+The addon adds a UI panel in the 3D view and custom attribute panels for _Object Data Properties_, _Material Properties,_ and _Texture properties_
+
+### Albam UI panel
 
 ![UI_Albam_panel](https://user-images.githubusercontent.com/18252816/179404333-c95645a7-69dc-44eb-a2cb-013cfb5eecb7.png)
 
