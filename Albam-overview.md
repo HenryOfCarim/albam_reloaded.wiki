@@ -25,3 +25,7 @@ After you select a .arc from the list you can export your mod by pressing this b
 #### Export only visible in the viewport meshes option
 
 Albam by default saves all(parented) meshes from the scene to a .arc archive but this can be very inconvenient, so if you don't want to include certain ones just enable this option.
+
+## Tools subpanel
+
+Here are all the tools to make a modding process easier
