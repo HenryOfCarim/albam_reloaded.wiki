@@ -14,4 +14,11 @@ After selecting and pressing the _Import Item_ button few seconds will pass and 
 
 #### Select .arc for export
 
-There is a list where will be the names of all imported .arc that you can export so before you import any archive it will stay blank. Also the export button will stay disabled until you select a .arc from the list.
+This is a list where will be the names of all imported .arc that you can export so before you import any archive it will stay blank. Also, the export button will stay disabled until you select a .arc from the list.
+
+#### Export selected .arc button
+
+After you select a .arc from the list you can export your mod by pressing this button, it opens a file export dialog, please set a full archive name with .arc extension
+
+![image](https://user-images.githubusercontent.com/18252816/179418030-119e9ca4-6106-4408-9ee2-8faa5d3e9b78.png)
+
