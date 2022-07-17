@@ -34,6 +34,7 @@ Here are all tools to make a modding process easier
 Unfortunately, MTFramework doesn't understand the concept of UV seams, edges on borders of the UV island must be split otherwise the textures will "leak" on those areas. The tool will do all the work for you with selected meshes
 
 ### Select invalid meshes
+Resident Evil 5 has a limit of <32 bone influences per mesh and export will fail 
 ### Remove empty vertex groups
 
 ## Albam Mesh panel
