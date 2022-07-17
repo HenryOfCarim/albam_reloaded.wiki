@@ -28,4 +28,12 @@ Albam by default saves all(parented) meshes from the scene to a .arc archive but
 
 ## Tools subpanel
 
-Here are all the tools to make a modding process easier
+Here are all tools to make a modding process easier
+
+### Fix leaked textures
+### Select invalid meshes
+### Remove empty vertex groups
+
+## Mesh panel
+## Material panel
+## Texture panel
