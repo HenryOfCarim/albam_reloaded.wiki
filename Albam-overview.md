@@ -1,0 +1,1 @@
+The addon adds a UI panel in the 3D view
