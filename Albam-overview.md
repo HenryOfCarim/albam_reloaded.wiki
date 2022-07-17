@@ -31,9 +31,11 @@ Albam by default saves all(parented) meshes from the scene to a .arc archive but
 Here are all tools to make a modding process easier
 
 ### Fix leaked textures
+Unfortunately, MTFramework doesn't understand the concept of UV seams, the edge borders of the UV island must be split otherwise the textures will "leak" on those areas. The tool will do all the work for you with selected meshes
+
 ### Select invalid meshes
 ### Remove empty vertex groups
 
-## Mesh panel
-## Material panel
-## Texture panel
+## Albam Mesh panel
+## Albam Material panel
+## Albam Texture panel
