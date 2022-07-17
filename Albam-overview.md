@@ -1,15 +1,17 @@
-The addon adds a UI panel in the 3D view and custom attribute panels for _Object Data Properties_, _Material Properties,_ and _Texture properties_
+The addon adds a UI panel in the 3D view and custom attribute panels for _Object Data Properties_, _Material Properties,_, and _Texture properties_
 
 ### Albam UI panel
 
 ![UI_Albam_panel](https://user-images.githubusercontent.com/18252816/179404333-c95645a7-69dc-44eb-a2cb-013cfb5eecb7.png)
 
-1. Import .arc button
+#### Import .arc button
 
 Albam works directly with .arc archives and imports all meshes from them, by pressing this button a file selection window will open and you should select .arc from _Resident Evil 5\nativePC_MT\Image\Archive_ or your mod folder
 
 ![image](https://user-images.githubusercontent.com/18252816/179404769-4eefa7b1-3796-46f0-9ba4-cd9a6c9a1957.png)
 
-After selecting and pressing _Import Item_ button few seconds will pass and your archive will be imported
+After selecting and pressing the _Import Item_ button few seconds will pass and your archive will be imported
 
-2. Select .arc for export
+#### Select .arc for export
+
+There is a list where will be the names of all imported .arc that you can export so before you import any archive it will stay blank. Also the export button will stay disabled until you select a .arc from the list.
