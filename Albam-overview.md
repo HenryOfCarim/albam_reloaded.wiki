@@ -34,7 +34,7 @@ Here are all tools to make a modding process easier
 Unfortunately, MTFramework doesn't understand the concept of UV seams, edges on borders of the UV island must be split otherwise the textures will "leak" on those areas. The tool will do all the work for you with selected meshes
 
 ### Select invalid meshes
-Resident Evil 5 has a limit of <32 bone influences per mesh and export will fail, this button will select those meshes, it works only with visible in a viewport meshes.
+Resident Evil 5 has a limit of <32 bone influences per mesh and export will fail if even one of the exported meshes exceeds it, this button will select those meshes, it works only with visible in a viewport meshes.
 
 ### Remove empty vertex groups
 Currently, mesh visibility calculation doesn't work with empty vertex groups that blender can create for example when you parent your mesh to an armature with automatic weights. This button removes them for all meshes in a scene.
