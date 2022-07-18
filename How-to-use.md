@@ -1,12 +1,12 @@
 Albam addon works directly with .arc archives, importing known game data formats to Blender, .mod file is a mesh format, some archives have a few of them inside
 
-### Parenting meshes
+## Parenting meshes
 <img align="right" src="https://user-images.githubusercontent.com/18252816/178117714-63d9d95d-8857-4360-969d-c4d1fb54fa6c.png">
 
 Any mesh parented to .mod empty group will be exported, however just parented mesh without an armature modifier will work only for static meshes.
 To do it right for skeletal meshes, you should select an armature, then add your mesh to the selection and press Ctrl+P and select Armature Deform with a suitable option, _With automatic weights_ for example
 
-#### Mesh export limitation
+### Mesh export limitation
 * Mesh mesh be with applied transform(zero location, zero rotation, 1.0 scale)
 * Mesh must be triangulated
 * Mesh should have less than 32 bone influences
@@ -14,10 +14,14 @@ To do it right for skeletal meshes, you should select an armature, then add your
 * Mesh should have one material(one material slot)
 * Edges on borders of UV islands should be split(without this textures will look leaked)
 
-#### Double heads in cut-scenes
+### Double heads in cut-scenes
 <img align="right" src="https://user-images.githubusercontent.com/18252816/179399458-1d480de0-b2c0-4eb8-8403-3f0286c34e7d.png">
 There are some meshes with scripted visibility such as heads(that are replaced during cutscenes), Rebecca and Barry's weapons for finish moves, etc. They all have a custom render group index, by default it = 0. To make your mesh repeat the behavior of these meshes, just set the same number in
 Blender Object Data properties>[Albam]MTFramework mesh options>unk_render_group_index
- as an original mesh with custom groups has.
+ as an original mesh with custom groups have.
 
+## Dealing with materials
 
+The current implementation of materials is far from great
+
+## Dealing with textures
