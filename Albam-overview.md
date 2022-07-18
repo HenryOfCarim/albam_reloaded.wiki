@@ -40,12 +40,23 @@ Resident Evil 5 has a limit of <32 bone influences per mesh and export will fail
 Currently, mesh visibility calculation doesn't work with empty vertex groups that blender can create for example when you parent your mesh to an armature with automatic weights. This button removes them for all meshes in a scene.
 
 ## Albam MTFramework mesh option panel
-Albam imports game data from meshes as a bunch of custom attributes, unfortunately, their purpose is largely unknown but unk_render_group_index for example responsible for scripted mesh visibility, meshes with a specific index may be hidden or unhide during specific situations(cut-scenes, finishing moves, etc)
+Albam represents game data from imported meshes as a bunch of custom attributes, unfortunately, their purpose is largely unknown
 ![image](https://user-images.githubusercontent.com/18252816/179556070-b8797db3-3c91-4740-b8c4-87658f1be8b9.png)
 
+### unk_render_group_index
+Responsible for scripted mesh visibility, meshes with a specific index may be hidden or unhide during specific situations(cut-scenes, finishing moves, etc)
+
 ## Albam Material panel
-Albam imports game data from meshes as a bunch of custom attributes, unfortunately, their purpose is largely unknown.
+Albam imports game data from materials as a bunch of custom attributes, unfortunately, their purpose is largely unknown.
 ![image](https://user-images.githubusercontent.com/18252816/179557761-b1fad286-5724-4bb0-a079-3f7785aebcac.png)
+### alpha transparency
+To enable alpha channel transparency for a material, set unk_01_no_alpha to 0, and unk_01_alpha_transparency to 1
+### unk_detail_factor
+This value is responsible for a detail map multiplier for a material with the detail map
 
 ## Albam Texture panel
+Albam imports game data from textures as a bunch of custom attributes
+
 ![image](https://user-images.githubusercontent.com/18252816/179558085-828b5551-1cd7-4d43-a239-0a01e103d1a2.png)
+
+unk_f_red, unk_f_blue, unk_f_blue values are responsible for brightness\ color correction for a diffuse texture. The higher the value is, the brighter the texture. If values are different in channels it starts to work as a color correction.
