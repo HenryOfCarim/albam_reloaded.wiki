@@ -36,7 +36,15 @@ Unfortunately, MTFramework doesn't understand the concept of UV seams, edges on 
 ### Select invalid meshes
 Resident Evil 5 has a limit of <32 bone influences per mesh and export will fail 
 ### Remove empty vertex groups
+Currently, mesh visibility generation doesn't work with empty vertex groups that blender can create for example when you parent your mesh to an armature with automatic weights. This button removes them for all meshes in a scene.
 
-## Albam Mesh panel
+## Albam MTFramework mesh option panel
+Albam imports game data from meshes as a bunch of custom attributes, unfortunately, their purpose is largely unknown but unk_render_group_index for example responsible for scripted mesh visibility, meshes with a specific index may be hidden or unhide during specific situations(cut-scenes, finishing moves, etc)
+![image](https://user-images.githubusercontent.com/18252816/179556070-b8797db3-3c91-4740-b8c4-87658f1be8b9.png)
+
 ## Albam Material panel
+Albam imports game data from meshes as a bunch of custom attributes, unfortunately, their purpose is largely unknown.
+![image](https://user-images.githubusercontent.com/18252816/179557761-b1fad286-5724-4bb0-a079-3f7785aebcac.png)
+
 ## Albam Texture panel
+![image](https://user-images.githubusercontent.com/18252816/179558085-828b5551-1cd7-4d43-a239-0a01e103d1a2.png)
