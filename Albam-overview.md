@@ -41,6 +41,7 @@ Currently, mesh visibility calculation doesn't work with empty vertex groups tha
 
 ## Albam MTFramework mesh option panel
 Albam represents game data from imported meshes as a bunch of custom attributes, unfortunately, their purpose is largely unknown
+
 ![image](https://user-images.githubusercontent.com/18252816/179556070-b8797db3-3c91-4740-b8c4-87658f1be8b9.png)
 
 ### unk_render_group_index
