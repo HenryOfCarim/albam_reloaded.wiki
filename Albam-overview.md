@@ -1,4 +1,4 @@
-The addon adds a UI panel in the 3D view and custom attribute panels for _Object Data Properties_, _Material Properties,_, and _Texture properties_
+The addon adds a UI panel in the 3D view and custom attribute panels for `Object Data Properties`, `Material Properties`, and `Texture properties`
 
 ## Albam UI panel
 
@@ -10,7 +10,7 @@ Albam works directly with .arc archives and imports all meshes from them, by pre
 
 ![image](https://user-images.githubusercontent.com/18252816/179404769-4eefa7b1-3796-46f0-9ba4-cd9a6c9a1957.png)
 
-After selecting and pressing the _Import Item_ button few seconds will pass and your archive will be imported
+After selecting and pressing the `Import Item` button few seconds will pass and your archive will be imported
 
 ### Select .arc for export
 
@@ -18,7 +18,7 @@ This is a list where will be the names of all imported .arc that you can export 
 
 ### Export selected .arc button
 
-After you select a .arc from the list you can export your mod by pressing this button, it opens a file export dialog, please set a full archive name with the .arc extension. By pressing _Export Item_ your mod will be saved, it takes a few seconds.
+After you select a .arc from the list you can export your mod by pressing this button, it opens a file export dialog, please set a full archive name with the .arc extension. By pressing `Export Item` your mod will be saved, it takes a few seconds.
 
 ![image](https://user-images.githubusercontent.com/18252816/179418030-119e9ca4-6106-4408-9ee2-8faa5d3e9b78.png)
 
@@ -51,7 +51,7 @@ Responsible for scripted mesh visibility, meshes with a specific index may be hi
 Albam imports game data from materials as a bunch of custom attributes, unfortunately, their purpose is largely unknown.
 ![image](https://user-images.githubusercontent.com/18252816/179557761-b1fad286-5724-4bb0-a079-3f7785aebcac.png)
 ### alpha transparency
-To enable alpha channel transparency for a material, set unk_01_no_alpha to 0, and unk_01_alpha_transparency to 1
+To enable alpha channel transparency for a material, set `unk_01_no_alpha` to 0, and `unk_01_alpha_transparency` to 1
 ### unk_detail_factor
 This value is responsible for a detail map multiplier for a material with the detail map
 
@@ -60,4 +60,4 @@ Albam imports game data from textures as a bunch of custom attributes
 
 ![image](https://user-images.githubusercontent.com/18252816/179558085-828b5551-1cd7-4d43-a239-0a01e103d1a2.png)
 
-unk_f_red, unk_f_blue, unk_f_blue values are responsible for brightness\ color correction for a diffuse texture. The higher the value is, the brighter the texture. If values are different in channels it starts to work as a color correction.
+`unk_f_red`, `unk_f_blue`, `unk_f_blue` values are responsible for brightness\ color correction for a diffuse texture. The higher the value is, the brighter the texture. If values are different in channels it starts to work as a color correction.
