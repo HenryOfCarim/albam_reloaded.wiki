@@ -18,12 +18,16 @@ To do it right for skeletal meshes, you should select an armature, then add your
 
 ### Double heads in cut-scenes
 <img align="right" src="https://user-images.githubusercontent.com/18252816/179399458-1d480de0-b2c0-4eb8-8403-3f0286c34e7d.png">
+
+
 There are some meshes with scripted visibility such as heads(that are replaced during cutscenes), Rebecca and Barry's weapons for finish moves, etc. They all have a custom render group index, by default it = 0. To make your mesh repeat the behavior of these meshes, just set the same number in
-Blender Object Data properties>[Albam]MTFramework mesh options>unk_render_group_index
+Blender `Object Data properties>[Albam]MTFramework mesh options>unk_render_group_index`
  as an original mesh with custom groups have.
+
+Also currently if you import a cut-scene head and don't set `unk_render_group_index` to 0 for each mesh, it will look horrific after export.
 
 ## Dealing with materials
 
-The current implementation of materials is far from great
+The current implementation of materials is far from great because Blender PBR materials don't work well with traditional shader technic also many of material parameters are still unknown. In nutshell, you can duplicate, remove or rename materials, and also create new ones if you replicate the node scheme(it's used for detecting a texture type before export) but you can't change it. Some material parameters such as alpha transparency are solved, some are not and you should copy or edit the material with specific options like material with a detail\pattern map. Also, you're free in your possibility to change textures in material sockets.
 
 ## Dealing with textures
