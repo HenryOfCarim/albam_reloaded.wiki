@@ -34,7 +34,7 @@ The current implementation of materials is far from great because Blender PBR ma
 
 <img align="right" src="https://user-images.githubusercontent.com/18252816/179868041-675f88e9-0bbe-48f6-8242-70b0b9cef14d.png" width="30%">
 
-Textures are the most confusing part for the novice from my experience because Blender "textures" that you see on the textures tab actually are containers. Those containers include a texture name and path to an image on your PC Blender materials don't work with containers, they just get a texture name and path from a container for an image texture node and forget about it. So technically this container leaves unused but Blender hates unused resources and removes them after saving a file to .blend. So if you add new textures to your mod 
+Textures are the most confusing part for the novice from my experience because Blender "textures" that you see on the textures tab actually are containers. Those containers include a texture name and path to an image on your PC. Blender materials don't work with containers, they just get a texture name and path from a container for an image texture node and forget about it. So technically this container leaves unused but Blender hates unused resources and removes them after saving a file to .blend. So if you add new textures to your mod 
 > **Always set the Fake User option for your texture container**
 
 ![image](https://user-images.githubusercontent.com/18252816/180056089-661553b3-2a48-4a4a-bdd9-084d88946397.png)
