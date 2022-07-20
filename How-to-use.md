@@ -22,7 +22,9 @@ To do it right for skeletal meshes, you should select an armature, then add your
 
 There are some meshes with scripted visibility such as heads(that are replaced during cutscenes), Rebecca and Barry's weapons for finish moves, etc. They all have a custom render group index, by default it = 0. To make your mesh repeat the behavior of these meshes, just set the same number in
 Blender 
->`Object Data properties>[Albam]MTFramework mesh options>unk_render_group_index`
+>Object Data properties>
+>>[Albam]MTFramework mesh options>
+>>>unk_render_group_index
 
  as an original mesh with custom groups have.
 
