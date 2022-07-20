@@ -6,7 +6,7 @@ Albam addon works directly with .arc archives, importing known game data formats
 Any mesh parented to .mod empty group will be exported, however just parented mesh without an armature modifier will work only for static meshes.
 To do it right for skeletal meshes, you should select an armature, then add your mesh to the selection and press Ctrl+P and select Armature Deform with a suitable option, _With automatic weights_ for example
 
-**Note**: this option just does two operations at a time: parenting to an object and applying the armature modifier
+>**Note**: this option just does two operations at a time: parenting to an object and applying the armature modifier
 
 ### Mesh export limitation
 * Mesh mesh be with applied transform(zero location, zero rotation, 1.0 scale)
