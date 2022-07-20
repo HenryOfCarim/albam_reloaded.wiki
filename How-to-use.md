@@ -33,4 +33,4 @@ The current implementation of materials is far from great because Blender PBR ma
 ## Dealing with textures
 <img align="right" src="https://user-images.githubusercontent.com/18252816/179868041-675f88e9-0bbe-48f6-8242-70b0b9cef14d.png" width="30%">
 
-Textures are the most confusing part for the novice from my experience because Blender "textures" that you see on the textures tab actually are containers. Those containers include a texture name and path to an image on your PC but technically materials don't use them
+Textures are the most confusing part for the novice from my experience because Blender "textures" that you see on the textures tab actually are containers. Those containers include a texture name and path to an image on your PC Blender materials don't work with containers, they just get a texture name and path from a container for an image texture node and forget about it. So technically this container leaves unused
