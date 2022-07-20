@@ -42,3 +42,5 @@ Textures are the most confusing part for the novice from my experience because B
 > **Always set the Fake User option for your texture container**
 
 ![image](https://user-images.githubusercontent.com/18252816/180056089-661553b3-2a48-4a4a-bdd9-084d88946397.png)
+
+The name of the texture container is not important, it's not used outside Blender
