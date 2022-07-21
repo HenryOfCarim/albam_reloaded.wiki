@@ -40,7 +40,13 @@ The current implementation of materials is far from great because Blender PBR ma
 
 Textures are the most confusing part for the novice from my experience because Blender "textures" that you see on the textures tab actually are containers. Those containers include a texture name and path to an image on your PC. Blender materials don't work with containers, they just get a texture name and path from a container for an image texture node and forget about it. So technically this container leaves unused but Blender hates unused resources and removes them after saving a file to .blend. So if you add new textures to your mod 
 > **Always set the Fake User option for your texture container**
+![texture_panel](https://user-images.githubusercontent.com/18252816/180281728-1a929f04-5e5d-4991-b630-dd3d717704e2.png)
 
-![image](https://user-images.githubusercontent.com/18252816/180056089-661553b3-2a48-4a4a-bdd9-084d88946397.png)
 
-The name of the texture container is not important, it's not used outside Blender
+1. The name of the texture container is not important, it's not used outside Blender
+
+2. Texture name with .dds extension will be used in Blender texture list and in a .arc archive, `pl1400 ` prefix is a .mod name, used to avoid name conflicts with other textures
+
+3. Path to the .dds texture, should be valid. Be careful with .mod prefixes here, Blender understands numbers such as 1400 as UDIM tiling
+
+### About MTFramework textures
