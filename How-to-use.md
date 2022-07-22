@@ -54,6 +54,6 @@ The engine works with .tex - the custom texture format that consists of DDS text
 When you replace or add new textures you should remember a few things:
 * your textures should be saved in DDS format with enabled mipmaps(excluding only interface elements)
 * use BC3(DXT5) DDS compression for diffuse maps with alpha channel transparency and for normal maps, BC1(DXT1) for the rest
-* normal maps use a compression trick when the red channel is copied to an alpha channel and the red channel fill with a white color
+* normal maps use a compression trick when the red channel is copied to an alpha channel and the red channel fills with a white color
 ![normal_maps](https://user-images.githubusercontent.com/18252816/180372164-aae28f31-abae-4dfc-9850-83a1e5adc174.png)
 
