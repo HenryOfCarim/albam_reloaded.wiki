@@ -6,7 +6,9 @@ The addon adds a UI panel in the 3D view and custom attribute panels for `Object
 
 ### Import .arc button
 
-Albam works directly with .arc archives and imports all meshes from them, by pressing this button a file selection window will open and you should select .arc from _Resident Evil 5\nativePC_MT\Image\Archive_ or your mod folder
+Albam works directly with .arc archives and imports all meshes from them, by pressing this button a file selection window will open and you should select .arc from
+
+` Resident Evil 5\nativePC_MT\Image\Archive` or your mod folder
 
 ![image](https://user-images.githubusercontent.com/18252816/179404769-4eefa7b1-3796-46f0-9ba4-cd9a6c9a1957.png)
 
