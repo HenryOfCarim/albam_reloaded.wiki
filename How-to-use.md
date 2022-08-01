@@ -9,7 +9,7 @@ To do it right for skeletal meshes, you should select an armature, then add your
 >**Note**: this option just does two operations at a time: parenting to an object and applying the armature modifier
 
 ### Mesh export limitation
-* Mesh mesh be with applied transform(zero location, zero rotation, 1.0 scale)
+* Mesh must be with applied transforms(zero location, zero rotation, 1.0 scale)
 * Mesh must be triangulated
 * Mesh should have less than 32 bone influences
 * Mesh should not have empty vertex groups(currently mesh visibility calculation fails on this)
