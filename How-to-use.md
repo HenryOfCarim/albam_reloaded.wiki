@@ -10,7 +10,7 @@ To do it right for skeletal meshes, you should select an armature, then add your
 
 ### Mesh export limitation
 * Mesh must be with applied transforms(zero location, zero rotation, 1.0 scale)
-* Mesh must be triangulated
+* Mesh must be triangulated(Resident Evil 5 has a limit ~99k triangles per .mod)
 * Mesh should have less than 32 bone influences
 * Mesh should not have empty vertex groups(currently mesh visibility calculation fails on this)
 * Mesh should have one material(one material slot)
