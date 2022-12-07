@@ -56,4 +56,7 @@ When you replace or add new textures you should remember a few things:
 * use BC3(DXT5) DDS compression for diffuse maps with alpha channel transparency and for normal maps, BC1(DXT1) for the rest
 * normal maps use a compression trick when the red channel is copied to an alpha channel and the red channel fills with a white color
 ![normal_maps](https://user-images.githubusercontent.com/18252816/180372164-aae28f31-abae-4dfc-9850-83a1e5adc174.png)
+>**Note**: By default, the game uses DirectX-based normal maps however there is an option in material properties that allow inverting a green channel. Make sure the value of unk_normalmap_green_channel is equal to 1.0 not -1.0
+
+![image](https://user-images.githubusercontent.com/18252816/206141082-e426553f-1247-44b9-9424-7e3e124d510e.png)
 
