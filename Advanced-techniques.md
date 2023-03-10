@@ -1,4 +1,4 @@
-# Hair layering
+## Hair layering
 If you tried to add your own hair meshes there is a high chance that they didn't look right. There are some pesky issues with transparency and some hair cards(meshes) might have an awful black outline.
 
 ![image](https://user-images.githubusercontent.com/18252816/224217314-684e9213-4feb-4183-bba9-87fbefd1cd6a.png)
