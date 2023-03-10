@@ -5,4 +5,5 @@ If you tried to add your own hair meshes there is a high chance that they didn't
 
  Rendering alpha transparency is a tricky thing and to do it right the game engine needs to know the ordering of those semi-transparent cards. Transparency for currently invisible cards because of overlapping should be ignored but when the ordering is wrong you see the black outlines because the ordering says this card is located behind all other cards.
 
-So, how to fix this sorting issue in Blender? The concept of layers in a bulb will help us.
+So, how to fix this sorting issue in Blender? The concept of layers in a bulb will help us. To work as intended, a hair mesh should be separated into parts (layers) and they must be separated in such a way that each subsequent layer overlaps the previous one, but the cards of a particular layer do not overlap each other.
+![order](https://user-images.githubusercontent.com/18252816/224221008-790ea310-2b99-432a-be6e-43e0d6a500d5.png)
